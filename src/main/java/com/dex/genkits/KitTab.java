@@ -7,7 +7,7 @@ import com.dex.gencore.menu.MenuTab;
 import com.dex.gencore.config.Cfg;
 import com.dex.gencore.gui.Icons;
 import com.dex.gencore.season.WeekClock;
-import com.dex.gencore.shop.ShopConfig;
+import com.dex.gencore.feature.ItemSpec;
 import com.dex.gencore.util.Text;
 import org.bukkit.Bukkit;
 import org.bukkit.Material;
@@ -377,7 +377,7 @@ public final class KitTab implements MenuTab {
                     continue;
                 }
                 String[] e = p[i].split(":");
-                Enchantment ench = ShopConfig.enchantment(e[0]);
+                Enchantment ench = ItemSpec.enchantment(e[0]);
                 if (ench != null) meta.addEnchant(ench, e.length > 1 ? Integer.parseInt(e[1]) : 1, true);
             }
             if (meta != null) it.setItemMeta(meta);

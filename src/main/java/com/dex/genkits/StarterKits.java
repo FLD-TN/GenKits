@@ -96,7 +96,7 @@ public final class StarterKits implements Listener {
         Cfg en = c.section("enchants");
         if (en != null) {
             for (String k : en.keys()) {
-                var e = com.dex.gencore.shop.ShopConfig.enchantment(k);
+                var e = com.dex.gencore.feature.ItemSpec.enchantment(k);
                 if (e != null) item.addUnsafeEnchantment(e, en.integer(k, 1));
             }
             core().itemStyle().restyle(item);
