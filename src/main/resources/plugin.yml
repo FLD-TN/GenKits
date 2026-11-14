@@ -1,0 +1,17 @@
+name: GenKits
+version: '${version}'
+main: com.dex.genkits.GenKitsPlugin
+api-version: '1.21'
+author: Dex
+description: GenPvP kits - Kits and Classes tabs, starter kit, respawn kit
+depend: [GenCore]
+
+commands:
+  genkits:
+    description: GenKits admin
+    usage: /genkits reload
+
+permissions:
+  genkits.admin:
+    description: /genkits
+    default: op

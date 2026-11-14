@@ -1,0 +1,7 @@
+# GenKits - messages.yml
+# %time% %slots% %kit%
+kit-not-owned: '&#FF6B6B✘ Chưa sở hữu kit này'
+kit-once: '&#FF6B6B✘ Kit này chỉ nhận 1 lần mỗi mùa'
+kit-cooldown: '&#FF6B6B✘ Kit đang hồi. Thử lại sau &f%time%'
+kit-no-room: '&#FF6B6B✘ Cần &f%slots% &#FF6B6Bô trống trong túi đồ'
+kit-taken: '&#7CFC9A✔ Đã nhận %kit%'
