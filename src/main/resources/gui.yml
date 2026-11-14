@@ -11,8 +11,22 @@ tabs:
       - '&8[&#7CFC9AChuột trái để mở&8]'
 
 kits:
+  # Tab (7 chữ / hàng, 5 hàng): O = kit không ghi slot riêng (kit có slot thì nằm đúng slot đó)
+  layout:
+    - 'OOOOOOO'
+    - 'OOOOOOO'
+    - 'OOOOOOO'
+    - 'OOOOOOO'
+    - 'OOOOOOO'
   # Xem trước (chuột phải): %name% %cooldown% %menu%
   preview:
+    # Xem trước kit: O = đồ trong kit
+    layout:
+      - '.......'
+      - '.OOOOO.'
+      - '.OOOOO.'
+      - '.OOOOO.'
+      - '.OOOOO.'
     title: 'Previewing %name%'
     once: 'Once per season'
     info:

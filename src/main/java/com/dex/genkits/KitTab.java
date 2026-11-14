@@ -99,7 +99,8 @@ public final class KitTab implements MenuTab {
 
     @Override
     public int pages(Player viewer) {
-        return Math.max(1, (flowing().size() + CONTENT - 1) / CONTENT);
+        int per = Math.max(1, cells().length);
+        return Math.max(1, (flowing().size() + per - 1) / per);
     }
 
     @Override
@@ -121,16 +122,19 @@ public final class KitTab implements MenuTab {
             }
         }
         List<String> flow = flowing();
-        int index = page * CONTENT;
-        for (int i = 0; i < CONTENT && index < flow.size(); i++) {
-            int slot = MenuFrame.contentSlot(i);
-            if (taken.contains(slot)) continue;
+        int[] cells = cells();
+        int index = page * cells.length;
+        for (int i = 0; i < cells.length && index < flow.size(); i++) {
+            // a kit with its own slot already there (slot = number of the default frame)
+            int c = cells[i];
+            if (taken.contains((c / 7) * 9 + 2 + c % 7)) continue;
             String kid = flow.get(index++);
             Cfg k = kits().section("kits." + kid);
             if (k == null) continue;
-            pane.content(i, item(viewer, kid, k), click -> click(viewer, kid, k, click, pane));
+            pane.content(c, item(viewer, kid, k), click -> click(viewer, kid, k, click, pane));
         }
-        if (ids().isEmpty()) pane.slot(23, Icons.of(gui(), "kits.empty", Material.BARRIER), null);
+        if (ids().isEmpty()) pane.content(com.dex.gencore.gui.Layout.tab(gui(), "kits").middle('O'),
+                Icons.of(gui(), "kits.empty", Material.BARRIER), null);
     }
 
     private void click(Player viewer, String kid, Cfg k, ClickType click, Pane pane) {
@@ -181,13 +185,16 @@ public final class KitTab implements MenuTab {
         return Icons.of(m, k.str("name", kid), lore);
     }
 
-    private static final int[] PREVIEW_SLOTS = {12, 13, 14, 15, 16, 21, 22, 23, 24, 25, 30, 31, 32, 33, 34, 39, 40,
-            41, 42, 43};
+    /** kits.layout: O = kits without their own slot. kits.preview.layout: O = items of the previewed kit. */
+    private int[] cells() {
+        return com.dex.gencore.gui.Layout.tab(gui(), "kits").all('O');
+    }
 
     private void renderPreview(Player viewer, String kid, Pane pane) {
         Cfg k = kits().section("kits." + kid);
         List<ItemStack> items = previewItems(k);
-        for (int i = 0; i < items.size() && i < PREVIEW_SLOTS.length; i++) pane.slot(PREVIEW_SLOTS[i], items.get(i), null);
+        int[] shown = com.dex.gencore.gui.Layout.tab(gui(), "kits.preview").all('O');
+        for (int i = 0; i < items.size() && i < shown.length; i++) pane.content(shown[i], items.get(i), null);
         int cd = k.integer("cooldown", 0);
         String cooldown = cd < 0 ? gui().str("kits.preview.once", "Once per season") : WeekClock.duration(cd * 1000L);
         pane.slot(49, Icons.of(gui(), "kits.preview.info", Material.BOOK, "name", Text.plain(k.str("name", kid)),
