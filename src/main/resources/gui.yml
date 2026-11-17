@@ -8,7 +8,7 @@ tabs:
     lore:
       - '&#BFC7D5Kit theo rank và class'
       - ''
-      - '&#FFD24C▸ &eChuột trái để mở'
+      - '&8[&#7CFC9AChuột trái để mở&8]'
 
 kits:
   # Tab (7 chữ / hàng, 5 hàng): O = kit không ghi slot riêng (kit có slot thì nằm đúng slot đó)
@@ -42,13 +42,13 @@ kits:
         - ''
         - '&fVề menu %menu%.'
         - ''
-        - '&e▸ Chuột trái để quay lại'
+        - '&8[&#7FDBFFChuột trái để quay lại&8]'
   not-owned: '&#FF5555▸ Bạn chưa được nhận kit này'
   taken-once: '&#FF5555▸ Mùa này bạn đã nhận kit này'
   # %time%
   wait: '&#FF5555▸ Nhận lại sau %time%'
-  ready: '&#F9FA6A▸ Chuột trái để nhận'
-  click-preview: '&#F9FA6A▸ Chuột phải để xem trước'
+  ready: '&8[&#7CFC9AChuột trái để nhận&8]'
+  click-preview: '&8[&#7FDBFFChuột phải để xem trước&8]'
   empty:
     material: BARRIER
     name: '&#FF5555Chưa có gì ở đây'
@@ -77,5 +77,5 @@ classes:
   # %time%
   wait: '&#FF6B6B✘ Nhận lại sau %time%'
   click-lines:
-    - '&e▸ Chuột phải để xem trước'
-    - '&e▸ Chuột trái để nhận Class'
+    - '&8[&#7FDBFFChuột phải để xem trước&8]'
+    - '&8[&#7CFC9AChuột trái để nhận Class&8]'

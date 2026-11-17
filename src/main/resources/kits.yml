@@ -286,7 +286,7 @@ kits:
     permission: 'gencore.class.generator'
     cooldown: 604800
     lore:
-      - '&7Máy gens để khởi đầu base.'
+      - '&7Generators để khởi đầu base.'
     items:
       - 'gen:heart_of_the_sea 3'
       - 'gen:nether_star 2'
@@ -488,7 +488,7 @@ kits:
           - '&7Liệu bạn có đủ may mắn'
           - '&7để có bạn đồng hành hiếm, mạnh?'
           - ''
-          - '&e▸ Chuột phải để mở Random Pet Box'
+          - '&8[&#7CFC9AChuột phải để mở Random Pet Box&8]'
   upgrader:
     name: '&e&lUpgrader'
     icon: BOOK
@@ -498,7 +498,7 @@ kits:
     cooldown: 604800
     lore:
       - '&7Tiền để nâng cấp'
-      - '&7máy gens.'
+      - '&7Generators.'
     items:
       - 'bomb:instant-breaker 3'
     # Pika: 2 món server chưa có - chỉ hiện, chưa phát
@@ -516,7 +516,7 @@ kits:
           - '&fblock thủ trong'
           - '&fcube này thêm &9+1 cấp&f!'
           - ''
-          - '&e▸ Chuột phải để dùng'
+          - '&8[&#7CFC9AChuột phải để dùng&8]'
       token:
         material: PRISMARINE_SHARD
         amount: 3
@@ -524,9 +524,9 @@ kits:
         lore:
           - ''
           - '&fTăng cấp cho'
-          - '&f1 máy gens thêm &a+1 cấp&f!'
+          - '&f1 Generators thêm &a+1 cấp&f!'
           - ''
-          - '&e▸ Chuột phải vào máy để dùng'
+          - '&8[&#7CFC9AChuột phải vào máy để dùng&8]'
   generatorplus:
     name: '&e&lGeneratorPlus'
     icon: BOOK
@@ -535,7 +535,7 @@ kits:
     permission: 'gencore.class.generatorplus'
     cooldown: 604800
     lore:
-      - '&7Máy gens mạnh hơn'
+      - '&7Generators mạnh hơn'
       - '&7cho base.'
     items:
       - 'gen:wind 3'

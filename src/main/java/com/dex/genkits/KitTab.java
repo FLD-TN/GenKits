@@ -157,8 +157,8 @@ public final class KitTab implements MenuTab {
         else if (wait < 0) lore.add(gui().str("kits.taken-once", "&#FF5555▸ Mùa này bạn đã nhận kit này"));
         else if (wait > 0) lore.add(Text.fill(gui().str("kits.wait", "&#FF5555▸ Nhận lại sau %time%"),
                 "time", WeekClock.duration(wait)));
-        else lore.add(gui().str("kits.ready", "&#F9FA6A▸ Chuột trái để nhận"));
-        lore.add(gui().str("kits.click-preview", "&#F9FA6A▸ Chuột phải để xem trước"));
+        else lore.add(gui().str("kits.ready", "&8[&#7CFC9AChuột trái để nhận&8]"));
+        lore.add(gui().str("kits.click-preview", "&8[&#7FDBFFChuột phải để xem trước&8]"));
         Material m = Icons.material(k.str("icon", "CHEST"), Material.CHEST);
         return Icons.texture(Icons.of(m, k.str("name", kid), lore), k.str("texture", ""));
     }
