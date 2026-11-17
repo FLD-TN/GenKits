@@ -42,13 +42,13 @@ kits:
         - ''
         - '&fVề menu %menu%.'
         - ''
-        - '&8[&#7FDBFFChuột trái để quay lại&8]'
-  not-owned: '&#FF6B6B✘ Bạn chưa được nhận kit này'
-  taken-once: '&#FF6B6B✘ Mùa này bạn đã nhận kit này'
+        - '&e▸ Chuột trái để quay lại'
+  not-owned: '&#FF5555▸ Bạn chưa được nhận kit này'
+  taken-once: '&#FF5555▸ Mùa này bạn đã nhận kit này'
   # %time%
-  wait: '&#FF6B6B✘ Nhận lại sau %time%'
-  ready: '&8[&#7CFC9AChuột trái để nhận&8]'
-  click-preview: '&8[&#7FDBFFChuột phải để xem trước&8]'
+  wait: '&#FF5555▸ Nhận lại sau %time%'
+  ready: '&#F9FA6A▸ Chuột trái để nhận'
+  click-preview: '&#F9FA6A▸ Chuột phải để xem trước'
   empty:
     material: BARRIER
     name: '&#FF5555Chưa có gì ở đây'
@@ -77,5 +77,5 @@ classes:
   # %time%
   wait: '&#FF6B6B✘ Nhận lại sau %time%'
   click-lines:
-    - '&8[&#7FDBFFChuột phải để xem trước&8]'
-    - '&8[&#7CFC9AChuột trái để nhận Class&8]'
+    - '&e▸ Chuột phải để xem trước'
+    - '&e▸ Chuột trái để nhận Class'

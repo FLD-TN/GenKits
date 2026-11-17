@@ -488,7 +488,7 @@ kits:
           - '&7Liệu bạn có đủ may mắn'
           - '&7để có bạn đồng hành hiếm, mạnh?'
           - ''
-          - '&8[&#7CFC9AChuột phải để mở Random Pet Box&8]'
+          - '&e▸ Chuột phải để mở Random Pet Box'
   upgrader:
     name: '&e&lUpgrader'
     icon: BOOK
@@ -516,7 +516,7 @@ kits:
           - '&fblock thủ trong'
           - '&fcube này thêm &9+1 cấp&f!'
           - ''
-          - '&8[&#7CFC9AChuột phải để dùng&8]'
+          - '&e▸ Chuột phải để dùng'
       token:
         material: PRISMARINE_SHARD
         amount: 3
@@ -526,7 +526,7 @@ kits:
           - '&fTăng cấp cho'
           - '&f1 máy gens thêm &a+1 cấp&f!'
           - ''
-          - '&8[&#7CFC9AChuột phải vào máy để dùng&8]'
+          - '&e▸ Chuột phải vào máy để dùng'
   generatorplus:
     name: '&e&lGeneratorPlus'
     icon: BOOK
