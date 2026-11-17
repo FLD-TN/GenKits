@@ -157,7 +157,7 @@ public final class GenKitsPlugin extends JavaPlugin {
 
     public void send(Player p, String key, Object... ph) {
         String m = messages.str(key, "");
-        if (!m.isEmpty()) p.sendMessage(Text.color(Text.fill(m, ph)));
+        if (!m.isEmpty()) p.sendMessage(Text.color(messages.str("prefix", "") + Text.fill(m, ph)));
     }
 
     private static void say(CommandSender s, String m) {
