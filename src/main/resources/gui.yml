@@ -8,7 +8,7 @@ tabs:
     lore:
       - '&#BFC7D5Kit theo rank và class'
       - ''
-      - '&8[&#7CFC9AChuột trái để mở&8]'
+      - '&#FFD24C▸ &eChuột trái để mở'
 
 kits:
   # Tab (7 chữ / hàng, 5 hàng): O = kit không ghi slot riêng (kit có slot thì nằm đúng slot đó)

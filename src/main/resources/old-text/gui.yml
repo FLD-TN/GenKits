@@ -42,3 +42,9 @@ classes:
   click-lines:
   - '&e▸ Right Click to preview class'
   - '&e▸ Click to get the class'
+tabs:
+  kits:
+    lore:
+    - '&#BFC7D5Kit theo rank và class'
+    - ''
+    - '&8[&#7CFC9AChuột trái để mở&8]'
