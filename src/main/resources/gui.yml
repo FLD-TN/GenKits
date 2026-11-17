@@ -27,37 +27,37 @@ kits:
       - '.OOOOO.'
       - '.OOOOO.'
       - '.OOOOO.'
-    title: 'Previewing %name%'
-    once: 'Once per season'
+    title: 'Xem trước %name%'
+    once: '1 lần mỗi mùa'
     info:
       material: BOOK
-      name: '&a&lClass %name%'
+      name: '&aClass %name%'
       lore:
         - ''
-        - '&fCooldown: &e%cooldown%'
+        - '&fHồi lại sau: &e%cooldown%'
     back:
       material: BARRIER
-      name: '&c&lGo Back'
+      name: '&cQuay lại'
       lore:
         - ''
-        - '&fReturn to the %menu% menu.'
+        - '&fVề menu %menu%.'
         - ''
-        - '&e▸ Click to go back'
-  not-owned: '&#FF5555▸ You are not allowed to claim this kit!'
-  taken-once: '&#FF5555▸ You already claimed this kit this season!'
+        - '&8[&#7FDBFFChuột trái để quay lại&8]'
+  not-owned: '&#FF6B6B✘ Bạn chưa được nhận kit này'
+  taken-once: '&#FF6B6B✘ Mùa này bạn đã nhận kit này'
   # %time%
-  wait: '&#FF5555▸ You can claim this kit again in %time%'
-  ready: '&#F9FA6A▸ Left Click to redeem!'
-  click-preview: '&#F9FA6A▸ Right Click to preview!'
+  wait: '&#FF6B6B✘ Nhận lại sau %time%'
+  ready: '&8[&#7CFC9AChuột trái để nhận&8]'
+  click-preview: '&8[&#7FDBFFChuột phải để xem trước&8]'
   empty:
     material: BARRIER
-    name: '&#FF5555Nothing here yet'
+    name: '&#FF5555Chưa có gì ở đây'
     lore: []
   back:
     material: ARROW
-    name: '&#FF5555Back'
+    name: '&#FF5555Quay lại'
     lore:
-      - '&7Back to the kits'
+      - '&7Về danh sách kit'
 
 classes:
   # Icon class: nhận được ngay = icon-ready, chưa mở khoá / đang hồi = icon-locked (icon trong kits.yml không dùng)
@@ -65,17 +65,17 @@ classes:
   icon-locked: GRAY_DYE
   locked-lore:
     - ''
-    - '&#FF5555You do not have permission!'
+    - '&#FF6B6B✘ Chưa sở hữu'
     - ''
-    - '&#FF5555&lLOCKED'
-    - '&fThis item can be purchased'
-    - '&finside the &6Goldshop &funder'
-    - '&6&lClasses &fcategory.'
+    - '&#FF5555CHƯA MỞ KHOÁ'
+    - '&fMón này mua được'
+    - '&ftrong &6Shop Xu &fở mục'
+    - '&6Class&f.'
     - ''
-  ready: '&#55FF55You can claim this class!'
-  taken-once: '&#FF5555You already claimed this class this season!'
+  ready: '&#7CFC9A✔ Có thể nhận Class này'
+  taken-once: '&#FF6B6B✘ Mùa này bạn đã nhận Class này'
   # %time%
-  wait: '&#FF5555Claim it again in %time%'
+  wait: '&#FF6B6B✘ Nhận lại sau %time%'
   click-lines:
-    - '&e▸ Right Click to preview class'
-    - '&e▸ Click to get the class'
+    - '&8[&#7FDBFFChuột phải để xem trước&8]'
+    - '&8[&#7CFC9AChuột trái để nhận Class&8]'

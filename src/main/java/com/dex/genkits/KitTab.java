@@ -153,12 +153,12 @@ public final class KitTab implements MenuTab {
         if (category.equals("class")) return classItem(viewer, kid, k, owned, wait);
         List<String> lore = new ArrayList<>(k.list("lore"));
         lore.add("");
-        if (!owned) lore.add(gui().str("kits.not-owned", "&#FF5555▸ You are not allowed to claim this kit!"));
-        else if (wait < 0) lore.add(gui().str("kits.taken-once", "&#FF5555▸ You already claimed this kit this season!"));
-        else if (wait > 0) lore.add(Text.fill(gui().str("kits.wait", "&#FF5555▸ You can claim this kit again in %time%"),
+        if (!owned) lore.add(gui().str("kits.not-owned", "&#FF6B6B✘ Bạn chưa được nhận kit này"));
+        else if (wait < 0) lore.add(gui().str("kits.taken-once", "&#FF6B6B✘ Mùa này bạn đã nhận kit này"));
+        else if (wait > 0) lore.add(Text.fill(gui().str("kits.wait", "&#FF6B6B✘ Nhận lại sau %time%"),
                 "time", WeekClock.duration(wait)));
-        else lore.add(gui().str("kits.ready", "&#F9FA6A▸ Left Click to redeem!"));
-        lore.add(gui().str("kits.click-preview", "&#F9FA6A▸ Right Click to preview!"));
+        else lore.add(gui().str("kits.ready", "&8[&#7CFC9AChuột trái để nhận&8]"));
+        lore.add(gui().str("kits.click-preview", "&8[&#7FDBFFChuột phải để xem trước&8]"));
         Material m = Icons.material(k.str("icon", "CHEST"), Material.CHEST);
         return Icons.texture(Icons.of(m, k.str("name", kid), lore), k.str("texture", ""));
     }
@@ -171,10 +171,10 @@ public final class KitTab implements MenuTab {
         } else {
             lore.addAll(k.list("lore"));
             lore.add("");
-            if (wait < 0) lore.add(gui().str("classes.taken-once", "&#FF5555You already claimed this class this season!"));
-            else if (wait > 0) lore.add(Text.fill(gui().str("classes.wait", "&#FF5555Claim it again in %time%"),
+            if (wait < 0) lore.add(gui().str("classes.taken-once", "&#FF6B6B✘ Mùa này bạn đã nhận Class này"));
+            else if (wait > 0) lore.add(Text.fill(gui().str("classes.wait", "&#FF6B6B✘ Nhận lại sau %time%"),
                     "time", WeekClock.duration(wait)));
-            else lore.add(gui().str("classes.ready", "&#55FF55You can claim this class!"));
+            else lore.add(gui().str("classes.ready", "&#7CFC9A✔ Có thể nhận Class này"));
             lore.add("");
         }
         lore.addAll(gui().list("classes.click-lines"));
@@ -196,7 +196,7 @@ public final class KitTab implements MenuTab {
         int[] shown = com.dex.gencore.gui.Layout.tab(gui(), "kits.preview").all('O');
         for (int i = 0; i < items.size() && i < shown.length; i++) pane.content(shown[i], items.get(i), null);
         int cd = k.integer("cooldown", 0);
-        String cooldown = cd < 0 ? gui().str("kits.preview.once", "Once per season") : WeekClock.duration(cd * 1000L);
+        String cooldown = cd < 0 ? gui().str("kits.preview.once", "1 lần mỗi mùa") : WeekClock.duration(cd * 1000L);
         pane.slot(49, Icons.of(gui(), "kits.preview.info", Material.BOOK, "name", Text.plain(k.str("name", kid)),
                 "cooldown", cooldown), null);
         pane.slot(50, Icons.of(gui(), "kits.preview.back", Material.BARRIER,
@@ -211,7 +211,7 @@ public final class KitTab implements MenuTab {
         String kid = preview.get(viewer.getUniqueId());
         Cfg k = kid == null ? null : kits().section("kits." + kid);
         if (k == null) return null;
-        return Text.fill(gui().str("kits.preview.title", "Previewing %name%"), "name", Text.plain(k.str("name", kid)));
+        return Text.fill(gui().str("kits.preview.title", "Xem trước %name%"), "name", Text.plain(k.str("name", kid)));
     }
 
     private boolean owns(Player p, Cfg k) {

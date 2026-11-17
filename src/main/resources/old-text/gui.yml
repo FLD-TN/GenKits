@@ -1,0 +1,44 @@
+# Chữ mặc định của jar trước (tiếng Anh). Dòng nào trên server còn đúng chữ này thì dùng chữ mới của jar.
+kits:
+  preview:
+    title: Previewing %name%
+    once: Once per season
+    info:
+      name: '&a&lClass %name%'
+      lore:
+      - ''
+      - '&fCooldown: &e%cooldown%'
+    back:
+      name: '&c&lGo Back'
+      lore:
+      - ''
+      - '&fReturn to the %menu% menu.'
+      - ''
+      - '&e▸ Click to go back'
+  not-owned: '&#FF5555▸ You are not allowed to claim this kit!'
+  taken-once: '&#FF5555▸ You already claimed this kit this season!'
+  wait: '&#FF5555▸ You can claim this kit again in %time%'
+  ready: '&#F9FA6A▸ Left Click to redeem!'
+  click-preview: '&#F9FA6A▸ Right Click to preview!'
+  empty:
+    name: '&#FF5555Nothing here yet'
+  back:
+    name: '&#FF5555Back'
+    lore:
+    - '&7Back to the kits'
+classes:
+  locked-lore:
+  - ''
+  - '&#FF5555You do not have permission!'
+  - ''
+  - '&#FF5555&lLOCKED'
+  - '&fThis item can be purchased'
+  - '&finside the &6Goldshop &funder'
+  - '&6&lClasses &fcategory.'
+  - ''
+  ready: '&#55FF55You can claim this class!'
+  taken-once: '&#FF5555You already claimed this class this season!'
+  wait: '&#FF5555Claim it again in %time%'
+  click-lines:
+  - '&e▸ Right Click to preview class'
+  - '&e▸ Click to get the class'

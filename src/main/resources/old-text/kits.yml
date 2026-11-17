@@ -1,0 +1,225 @@
+# Chữ mặc định của jar trước (tiếng Anh). Dòng nào trên server còn đúng chữ này thì dùng chữ mới của jar.
+kits:
+  starter:
+    lore:
+    - ''
+    - '&fA free kit with the basics'
+    - '&ffor every player.'
+  hero:
+    lore:
+    - ''
+    - '&fUnlock this rank through &#FFD24C/goldshop&f,'
+    - '&fby purchasing &#55D8FFCrates &for through'
+    - '&fyour regular &#7BC812Gameplay &fprogress.'
+    - ''
+    - '&#F5C845Higher ranks unlocks new perks & rewards.'
+  hero-once:
+    lore:
+    - ''
+    - '&fUnlock this rank through &#FFD24C/goldshop&f,'
+    - '&fby purchasing &#55D8FFCrates &for through'
+    - '&fyour regular &#7BC812Gameplay &fprogress.'
+    - ''
+    - '&#F5C845Higher ranks unlocks new perks & rewards.'
+  master:
+    lore:
+    - ''
+    - '&fUnlock this rank through &#FFD24C/goldshop&f,'
+    - '&fby purchasing &#55D8FFCrates &for through'
+    - '&fyour regular &#7BC812Gameplay &fprogress.'
+    - ''
+    - '&#F5C845Higher ranks unlocks new perks & rewards.'
+  master-once:
+    lore:
+    - ''
+    - '&fUnlock this rank through &#FFD24C/goldshop&f,'
+    - '&fby purchasing &#55D8FFCrates &for through'
+    - '&fyour regular &#7BC812Gameplay &fprogress.'
+    - ''
+    - '&#F5C845Higher ranks unlocks new perks & rewards.'
+  legend:
+    lore:
+    - ''
+    - '&fUnlock this rank through &#FFD24C/goldshop&f,'
+    - '&fby purchasing &#55D8FFCrates &for through'
+    - '&fyour regular &#7BC812Gameplay &fprogress.'
+    - ''
+    - '&#F5C845Higher ranks unlocks new perks & rewards.'
+  legend-once:
+    lore:
+    - ''
+    - '&fUnlock this rank through &#FFD24C/goldshop&f,'
+    - '&fby purchasing &#55D8FFCrates &for through'
+    - '&fyour regular &#7BC812Gameplay &fprogress.'
+    - ''
+    - '&#F5C845Higher ranks unlocks new perks & rewards.'
+  champion:
+    lore:
+    - ''
+    - '&fUnlock this rank through &#FFD24C/goldshop&f,'
+    - '&fby purchasing &#55D8FFCrates &for through'
+    - '&fyour regular &#7BC812Gameplay &fprogress.'
+    - ''
+    - '&#F5C845Higher ranks unlocks new perks & rewards.'
+  champion-once:
+    lore:
+    - ''
+    - '&fUnlock this rank through &#FFD24C/goldshop&f,'
+    - '&fby purchasing &#55D8FFCrates &for through'
+    - '&fyour regular &#7BC812Gameplay &fprogress.'
+    - ''
+    - '&#F5C845Higher ranks unlocks new perks & rewards.'
+  zeus:
+    lore:
+    - ''
+    - '&fUnlock this rank through &#FFD24C/goldshop&f,'
+    - '&fby purchasing &#55D8FFCrates &for through'
+    - '&fyour regular &#7BC812Gameplay &fprogress.'
+    - ''
+    - '&#F5C845Higher ranks unlocks new perks & rewards.'
+  zeus-once:
+    lore:
+    - ''
+    - '&fUnlock this rank through &#FFD24C/goldshop&f,'
+    - '&fby purchasing &#55D8FFCrates &for through'
+    - '&fyour regular &#7BC812Gameplay &fprogress.'
+    - ''
+    - '&#F5C845Higher ranks unlocks new perks & rewards.'
+  ultimate:
+    lore:
+    - ''
+    - '&fUnlock this rank through &#FFD24C/goldshop&f,'
+    - '&fby purchasing &#55D8FFCrates &for through'
+    - '&fyour regular &#7BC812Gameplay &fprogress.'
+    - ''
+    - '&#F5C845Higher ranks unlocks new perks & rewards.'
+  ultimate-once:
+    lore:
+    - ''
+    - '&fUnlock this rank through &#FFD24C/goldshop&f,'
+    - '&fby purchasing &#55D8FFCrates &for through'
+    - '&fyour regular &#7BC812Gameplay &fprogress.'
+    - ''
+    - '&#F5C845Higher ranks unlocks new perks & rewards.'
+  overlord:
+    lore:
+    - ''
+    - '&fUnlock this rank through &#FFD24C/goldshop&f,'
+    - '&fby purchasing &#55D8FFCrates &for through'
+    - '&fyour regular &#7BC812Gameplay &fprogress.'
+    - ''
+    - '&#F5C845Higher ranks unlocks new perks & rewards.'
+  overlord-once:
+    lore:
+    - ''
+    - '&fUnlock this rank through &#FFD24C/goldshop&f,'
+    - '&fby purchasing &#55D8FFCrates &for through'
+    - '&fyour regular &#7BC812Gameplay &fprogress.'
+    - ''
+    - '&#F5C845Higher ranks unlocks new perks & rewards.'
+  generator:
+    lore:
+    - '&7Generators to start your base.'
+  netherite:
+    lore:
+    - '&7Full Netherite armor.'
+  archer:
+    lore:
+    - '&7Bow, crossbow and arrows.'
+  protection:
+    lore:
+    - '&7Protection blocks for your base.'
+  swordsman:
+    lore:
+    - '&7A strong sword and golden apples.'
+  axeman:
+    lore:
+    - '&7A heavy axe and golden apples.'
+  fighter:
+    lore:
+    - '&7Full Diamond armor.'
+  boss:
+    lore:
+    - '&7Supplies for boss fights.'
+    show:
+      venom:
+        lore:
+        - '&fSummons a &8Venom Boss &finside'
+        - '&fthe outpost. Boss will be summoned'
+        - '&fon the location that you placed it.'
+        - ''
+        - '&b&lRewards:'
+        - ' &7⬩ &b&lElytra &f25.0%'
+        - ' &7⬩ &c25 Souls &f100.0%'
+        - ' &7⬩ &c&lBoss Loot Bag &f100.0%'
+        - ' &7⬩ &b&lOffline Generator &fUpgrade Top 1'
+        - ''
+        - '&fPlace egg in the &6Outpost'
+        - '&fto summon this boss.'
+      dragon:
+        lore:
+        - '&fSummons a &dDragon Boss &finside'
+        - '&fthe outpost. Boss will be summoned'
+        - '&fon the location that you placed it.'
+        - ''
+        - '&b&lRewards:'
+        - ' &7⬩ &b&lTotem Of Undying &f25.0%'
+        - ' &7⬩ &c25 Souls &f100.0%'
+        - ' &7⬩ &c&lBoss Loot Bag &f100.0%'
+        - ' &7⬩ &b&lOffline Generator &fUpgrade Top 1'
+        - ''
+        - '&fPlace egg in the &6Outpost'
+        - '&fto summon this boss.'
+  base:
+    lore:
+    - '&7Utility blocks to build a base.'
+  bombs:
+    lore:
+    - '&7Bombs to raid other bases.'
+  totems:
+    lore:
+    - '&7A Money and a Mining Totem.'
+  pets:
+    lore:
+    - '&7A pet for your adventures.'
+    show:
+      box:
+        lore:
+        - ''
+        - '&fOpen this &dmagical pet box &fto receive'
+        - '&d5 random pets&f, each with unique powers.'
+        - ''
+        - '&fEach pet includes limited uses,'
+        - '&fspecial abilities, and cooldowns.'
+        - ''
+        - '&7Do you have the luck to pull'
+        - '&7a rare or powerful companion?'
+        - ''
+        - '&e▸ Right Click to open your Random Pet Box'
+  upgrader:
+    lore:
+    - '&7Money to upgrade'
+    - '&7your generators.'
+    show:
+      strength:
+        lore:
+        - ''
+        - '&fA powerful relic of strength.'
+        - '&fOpen for instant protection.'
+        - ''
+        - '&fIncreases the level of all'
+        - '&fprotection blocks inside the'
+        - '&fchunk cube by &9+1 tier&f!'
+        - ''
+        - '&e▸ Right Click to use!'
+      token:
+        lore:
+        - ''
+        - '&fIncreases the level of'
+        - '&fa generator by &a+1 Tier&f!'
+        - ''
+        - '&e▸ Right Click a generator to use!'
+  generatorplus:
+    lore:
+    - '&7Stronger generators'
+    - '&7for your base.'
