@@ -66,6 +66,7 @@ public final class StarterKits implements Listener {
         for (String k : items.keys()) {
             ItemStack it = make(items.section(k));
             if (it == null) continue;
+            it = com.dex.gencore.api.GenMenuApi.gear(it, path, p.getUniqueId());
             EquipmentSlot slot = it.getType().getEquipmentSlot();
             if (slot.isArmor() && isEmpty(inv.getItem(slot))) inv.setItem(slot, it);
             else rest.add(it);

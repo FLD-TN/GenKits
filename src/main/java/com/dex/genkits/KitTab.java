@@ -255,7 +255,8 @@ public final class KitTab implements MenuTab {
         }
         // mark first: a second click in the same tick cannot take it twice
         GenMenuApi.playerData(p.getUniqueId(), "kit:" + kid, System.currentTimeMillis());
-        for (ItemStack it : items) p.getInventory().addItem(it);
+        // gear goes through GenItems: one look, origin tag "kit:<id>"
+        for (ItemStack it : items) p.getInventory().addItem(GenMenuApi.gear(it, "kit:" + kid, p.getUniqueId()));
         for (String c : k.list("commands")) {
             Bukkit.dispatchCommand(Bukkit.getConsoleSender(), Text.fill(c, "player", p.getName()));
         }
@@ -388,7 +389,8 @@ public final class KitTab implements MenuTab {
                 if (ench != null) meta.addEnchant(ench, e.length > 1 ? Integer.parseInt(e[1]) : 1, true);
             }
             if (meta != null) it.setItemMeta(meta);
-            out.add(new Entry(shown(it, amount, false), split(it, amount)));
+            // previews show gear the way GenItems hands it out
+            out.add(new Entry(shown(GenMenuApi.gearLook(it), amount, false), split(it, amount)));
         }
         return out;
     }
