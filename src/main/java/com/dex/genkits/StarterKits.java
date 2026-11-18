@@ -83,6 +83,11 @@ public final class StarterKits implements Listener {
     private ItemStack make(Cfg c) {
         if (c == null) return null;
         ItemStack item;
+        // a GenItems template: gi: '<TYPE>:<id>' (an entry the server wrote by hand with material / genpvp-* wins)
+        if (c.has("gi") && !c.fileHas("material") && !c.fileHas("genpvp-pickaxe") && !c.fileHas("genpvp-generator")) {
+            String[] t = c.str("gi", "").split(":", 2);
+            return t.length < 2 ? null : GenMenuApi.gearTemplate(t[0], t[1]);
+        }
         if (c.has("genpvp-pickaxe")) {
             Types.Pickaxe pick = core().types().pickaxe(c.str("genpvp-pickaxe", ""));
             if (pick == null) return null;

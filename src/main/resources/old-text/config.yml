@@ -1,0 +1,47 @@
+# Chữ mặc định của jar trước. Dòng nào trên server còn đúng chữ này thì dùng chữ mới của jar.
+starter-kit:
+  items:
+    helmet:
+      material: COPPER_HELMET
+      enchants:
+        protection: 2
+        unbreaking: 2
+    chestplate:
+      material: COPPER_CHESTPLATE
+      enchants:
+        protection: 2
+        unbreaking: 2
+    leggings:
+      material: COPPER_LEGGINGS
+      enchants:
+        protection: 2
+        unbreaking: 2
+    boots:
+      material: COPPER_BOOTS
+      enchants:
+        protection: 2
+        unbreaking: 2
+    sword:
+      material: COPPER_SWORD
+      enchants:
+        sharpness: 1
+        unbreaking: 2
+    pickaxe:
+      genpvp-pickaxe: copper
+      enchants:
+        efficiency: 1
+        unbreaking: 2
+    bow:
+      material: BOW
+respawn-kit:
+  items:
+    helmet:
+      material: LEATHER_HELMET
+    chestplate:
+      material: LEATHER_CHESTPLATE
+    leggings:
+      material: LEATHER_LEGGINGS
+    boots:
+      material: LEATHER_BOOTS
+    sword:
+      material: STONE_SWORD

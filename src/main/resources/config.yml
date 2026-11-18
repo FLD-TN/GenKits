@@ -4,26 +4,27 @@ menu:
   group: loadout
 
 # Kit lần đầu vào game (mỗi mùa 1 lần) và kit mỗi lần hồi sinh (Pika). Mỗi món: material, amount, enchants,
-# hoặc genpvp-pickaxe: <id pickaxes.yml> / genpvp-generator: <id generators.yml>. Giáp tự mặc vào ô còn trống.
+# hoặc genpvp-pickaxe: <id pickaxes.yml> / genpvp-generator: <id generators.yml>, hoặc gi: '<LOẠI>:<mã>' (mẫu GenItems,
+# sửa bằng /gi). Giáp tự mặc vào ô còn trống.
 starter-kit:
   enabled: true
   items:
-    helmet: { material: COPPER_HELMET, enchants: { protection: 2, unbreaking: 2 } }
-    chestplate: { material: COPPER_CHESTPLATE, enchants: { protection: 2, unbreaking: 2 } }
-    leggings: { material: COPPER_LEGGINGS, enchants: { protection: 2, unbreaking: 2 } }
-    boots: { material: COPPER_BOOTS, enchants: { protection: 2, unbreaking: 2 } }
-    sword: { material: COPPER_SWORD, enchants: { sharpness: 1, unbreaking: 2 } }
-    pickaxe: { genpvp-pickaxe: copper, enchants: { efficiency: 1, unbreaking: 2 } }
-    bow: { material: BOW }
+    helmet: { gi: 'ARMOR:copper_helmet_p2_u2' }
+    chestplate: { gi: 'ARMOR:copper_chestplate_p2_u2' }
+    leggings: { gi: 'ARMOR:copper_leggings_p2_u2' }
+    boots: { gi: 'ARMOR:copper_boots_p2_u2' }
+    sword: { gi: 'SWORD:copper_sword_s1_u2' }
+    pickaxe: { gi: 'PICKAXE:copper_e1_u2' }
+    bow: { gi: 'BOW:bow' }
     arrows: { material: ARROW, amount: 16 }
     food: { material: COOKED_PORKCHOP, amount: 16 }
     generator: { genpvp-generator: coal }
 respawn-kit:
   enabled: true
   items:
-    helmet: { material: LEATHER_HELMET }
-    chestplate: { material: LEATHER_CHESTPLATE }
-    leggings: { material: LEATHER_LEGGINGS }
-    boots: { material: LEATHER_BOOTS }
-    sword: { material: STONE_SWORD }
+    helmet: { gi: 'ARMOR:leather_helmet' }
+    chestplate: { gi: 'ARMOR:leather_chestplate' }
+    leggings: { gi: 'ARMOR:leather_leggings' }
+    boots: { gi: 'ARMOR:leather_boots' }
+    sword: { gi: 'SWORD:stone_sword' }
     food: { material: COOKED_PORKCHOP, amount: 6 }
