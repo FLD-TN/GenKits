@@ -5,6 +5,11 @@ kits:
     - ''
     - '&fA free kit with the basics'
     - '&ffor every player.'
+    items:
+    - STONE_SWORD 1
+    - STONE_PICKAXE 1
+    - LEATHER_CHESTPLATE 1
+    - COOKED_BEEF 16
   hero:
     lore:
     - ''
@@ -13,6 +18,13 @@ kits:
     - '&fyour regular &#7BC812Gameplay &fprogress.'
     - ''
     - '&#F5C845Higher ranks unlocks new perks & rewards.'
+    items:
+    - IRON_HELMET 1 protection:2
+    - IRON_CHESTPLATE 1 protection:2
+    - IRON_LEGGINGS 1 protection:2
+    - IRON_BOOTS 1 protection:2
+    - IRON_SWORD 1 sharpness:2
+    - GOLDEN_APPLE 4
   hero-once:
     lore:
     - ''
@@ -21,6 +33,9 @@ kits:
     - '&fyour regular &#7BC812Gameplay &fprogress.'
     - ''
     - '&#F5C845Higher ranks unlocks new perks & rewards.'
+    items:
+    - IRON_PICKAXE 1 efficiency:3 unbreaking:3
+    - ENDER_PEARL 4
   master:
     lore:
     - ''
@@ -29,6 +44,13 @@ kits:
     - '&fyour regular &#7BC812Gameplay &fprogress.'
     - ''
     - '&#F5C845Higher ranks unlocks new perks & rewards.'
+    items:
+    - IRON_HELMET 1 protection:3
+    - IRON_CHESTPLATE 1 protection:3
+    - IRON_LEGGINGS 1 protection:3
+    - IRON_BOOTS 1 protection:3
+    - IRON_SWORD 1 sharpness:3
+    - GOLDEN_APPLE 6
   master-once:
     lore:
     - ''
@@ -37,6 +59,9 @@ kits:
     - '&fyour regular &#7BC812Gameplay &fprogress.'
     - ''
     - '&#F5C845Higher ranks unlocks new perks & rewards.'
+    items:
+    - IRON_PICKAXE 1 efficiency:3 unbreaking:3
+    - ENDER_PEARL 6
   legend:
     lore:
     - ''
@@ -45,6 +70,13 @@ kits:
     - '&fyour regular &#7BC812Gameplay &fprogress.'
     - ''
     - '&#F5C845Higher ranks unlocks new perks & rewards.'
+    items:
+    - DIAMOND_HELMET 1 protection:2
+    - DIAMOND_CHESTPLATE 1 protection:2
+    - DIAMOND_LEGGINGS 1 protection:2
+    - DIAMOND_BOOTS 1 protection:2
+    - DIAMOND_SWORD 1 sharpness:2
+    - GOLDEN_APPLE 8
   legend-once:
     lore:
     - ''
@@ -53,6 +85,9 @@ kits:
     - '&fyour regular &#7BC812Gameplay &fprogress.'
     - ''
     - '&#F5C845Higher ranks unlocks new perks & rewards.'
+    items:
+    - DIAMOND_PICKAXE 1 efficiency:3 unbreaking:3
+    - ENDER_PEARL 8
   champion:
     lore:
     - ''
@@ -61,6 +96,13 @@ kits:
     - '&fyour regular &#7BC812Gameplay &fprogress.'
     - ''
     - '&#F5C845Higher ranks unlocks new perks & rewards.'
+    items:
+    - DIAMOND_HELMET 1 protection:3
+    - DIAMOND_CHESTPLATE 1 protection:3
+    - DIAMOND_LEGGINGS 1 protection:3
+    - DIAMOND_BOOTS 1 protection:3
+    - DIAMOND_SWORD 1 sharpness:3
+    - GOLDEN_APPLE 10
   champion-once:
     lore:
     - ''
@@ -69,6 +111,9 @@ kits:
     - '&fyour regular &#7BC812Gameplay &fprogress.'
     - ''
     - '&#F5C845Higher ranks unlocks new perks & rewards.'
+    items:
+    - DIAMOND_PICKAXE 1 efficiency:3 unbreaking:3
+    - ENDER_PEARL 10
   zeus:
     lore:
     - ''
@@ -77,6 +122,13 @@ kits:
     - '&fyour regular &#7BC812Gameplay &fprogress.'
     - ''
     - '&#F5C845Higher ranks unlocks new perks & rewards.'
+    items:
+    - DIAMOND_HELMET 1 protection:4
+    - DIAMOND_CHESTPLATE 1 protection:4
+    - DIAMOND_LEGGINGS 1 protection:4
+    - DIAMOND_BOOTS 1 protection:4
+    - DIAMOND_SWORD 1 sharpness:4
+    - GOLDEN_APPLE 12
   zeus-once:
     lore:
     - ''
@@ -85,6 +137,9 @@ kits:
     - '&fyour regular &#7BC812Gameplay &fprogress.'
     - ''
     - '&#F5C845Higher ranks unlocks new perks & rewards.'
+    items:
+    - DIAMOND_PICKAXE 1 efficiency:3 unbreaking:3
+    - ENDER_PEARL 12
   ultimate:
     lore:
     - ''
@@ -93,6 +148,13 @@ kits:
     - '&fyour regular &#7BC812Gameplay &fprogress.'
     - ''
     - '&#F5C845Higher ranks unlocks new perks & rewards.'
+    items:
+    - NETHERITE_HELMET 1 protection:3
+    - NETHERITE_CHESTPLATE 1 protection:3
+    - NETHERITE_LEGGINGS 1 protection:3
+    - NETHERITE_BOOTS 1 protection:3
+    - NETHERITE_SWORD 1 sharpness:3
+    - ENCHANTED_GOLDEN_APPLE 1
   ultimate-once:
     lore:
     - ''
@@ -101,6 +163,9 @@ kits:
     - '&fyour regular &#7BC812Gameplay &fprogress.'
     - ''
     - '&#F5C845Higher ranks unlocks new perks & rewards.'
+    items:
+    - NETHERITE_PICKAXE 1 efficiency:3 unbreaking:3
+    - ENDER_PEARL 14
   overlord:
     lore:
     - ''
@@ -109,6 +174,13 @@ kits:
     - '&fyour regular &#7BC812Gameplay &fprogress.'
     - ''
     - '&#F5C845Higher ranks unlocks new perks & rewards.'
+    items:
+    - NETHERITE_HELMET 1 protection:4
+    - NETHERITE_CHESTPLATE 1 protection:4
+    - NETHERITE_LEGGINGS 1 protection:4
+    - NETHERITE_BOOTS 1 protection:4
+    - NETHERITE_SWORD 1 sharpness:4
+    - ENCHANTED_GOLDEN_APPLE 2
   overlord-once:
     lore:
     - ''
@@ -117,12 +189,23 @@ kits:
     - '&fyour regular &#7BC812Gameplay &fprogress.'
     - ''
     - '&#F5C845Higher ranks unlocks new perks & rewards.'
+    items:
+    - NETHERITE_PICKAXE 1 efficiency:3 unbreaking:3
+    - ENDER_PEARL 16
   generator:
     lore:
     - '&7Generators to start your base.'
   netherite:
     lore:
     - '&7Full Netherite armor.'
+    items:
+    - NETHERITE_HELMET 1
+    - NETHERITE_CHESTPLATE 1
+    - NETHERITE_LEGGINGS 1
+    - NETHERITE_BOOTS 1
+    - NETHERITE_SWORD 1
+    - NETHERITE_AXE 1
+    - NETHERITE_PICKAXE 1
   archer:
     lore:
     - '&7Bow, crossbow and arrows.'
@@ -132,12 +215,22 @@ kits:
   swordsman:
     lore:
     - '&7A strong sword and golden apples.'
+    items:
+    - NETHERITE_SWORD 1 sharpness:5 unbreaking:3 fire_aspect:2
   axeman:
     lore:
     - '&7A heavy axe and golden apples.'
+    items:
+    - NETHERITE_AXE 1 sharpness:5 unbreaking:3 fire_aspect:2
   fighter:
     lore:
     - '&7Full Diamond armor.'
+    items:
+    - NETHERITE_HELMET 1 protection:4 unbreaking:4
+    - NETHERITE_CHESTPLATE 1 protection:4 unbreaking:4
+    - NETHERITE_LEGGINGS 1 protection:4 unbreaking:4
+    - NETHERITE_BOOTS 1 protection:4 unbreaking:4 feather_falling:4
+    - NETHERITE_SWORD 1 sharpness:4 unbreaking:4
   boss:
     lore:
     - '&7Supplies for boss fights.'

@@ -338,6 +338,12 @@ public final class KitTab implements MenuTab {
                 ItemStack one = null;
                 boolean suffix = true;
                 switch (kind) {
+                    // a GenItems template: gi:<TYPE>:<id>
+                    case "gi" -> {
+                        int c2 = id.indexOf(':');
+                        if (c2 > 0) one = GenMenuApi.gearTemplate(id.substring(0, c2), id.substring(c2 + 1));
+                        suffix = false;
+                    }
                     case "gen" -> {
                         var g = core.types().generator(id);
                         if (g != null) one = items.generator(g, g.durability());
