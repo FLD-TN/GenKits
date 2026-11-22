@@ -527,7 +527,7 @@ kits:
           - '&fTăng cấp cho'
           - '&f1 Generators thêm &a+1 cấp&f!'
           - ''
-          - '&8[&#7CFC9AChuột phải vào máy để dùng&8]'
+          - '&8[&#7CFC9AChuột phải vào Generators để dùng&8]'
   generatorplus:
     name: '&e&lGeneratorPlus'
     icon: BOOK
