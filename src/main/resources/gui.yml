@@ -77,5 +77,5 @@ classes:
   # %time%
   wait: '&#FF6B6B✘ Nhận lại sau %time%'
   click-lines:
-    - '&8[&#7FDBFFChuột phải để xem trước&8]'
     - '&8[&#7CFC9AChuột trái để nhận Class&8]'
+    - '&8[&#7FDBFFChuột phải để xem trước&8]'

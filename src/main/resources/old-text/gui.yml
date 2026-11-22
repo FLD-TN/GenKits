@@ -42,6 +42,9 @@ classes:
   click-lines:
   - '&e▸ Right Click to preview class'
   - '&e▸ Click to get the class'
+  click-lines~2:
+  - '&8[&#7FDBFFChuột phải để xem trước&8]'
+  - '&8[&#7CFC9AChuột trái để nhận Class&8]'
 tabs:
   kits:
     lore:
