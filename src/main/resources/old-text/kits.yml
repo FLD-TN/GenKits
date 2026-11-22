@@ -249,6 +249,19 @@ kits:
         - ''
         - '&fPlace egg in the &6Outpost'
         - '&fto summon this boss.'
+        lore~2:
+        - '&fTriệu hồi &8Venom Boss &ftrong'
+        - '&fOutpost. Boss sẽ xuất hiện'
+        - '&fngay chỗ bạn đặt trứng.'
+        - ''
+        - '&bPhần thưởng:'
+        - ' &7⬩ &b&lElytra &f25.0%'
+        - ' &7⬩ &c25 Soul &f100.0%'
+        - ' &7⬩ &c&lBoss Loot Bag &f100.0%'
+        - ' &7⬩ &b&lOffline Generator &fUpgrade Top 1'
+        - ''
+        - '&fĐặt trứng ở &6Outpost'
+        - '&fđể triệu hồi boss này.'
       dragon:
         lore:
         - '&fSummons a &dDragon Boss &finside'
@@ -263,6 +276,19 @@ kits:
         - ''
         - '&fPlace egg in the &6Outpost'
         - '&fto summon this boss.'
+        lore~2:
+        - '&fTriệu hồi &dDragon Boss &ftrong'
+        - '&fOutpost. Boss sẽ xuất hiện'
+        - '&fngay chỗ bạn đặt trứng.'
+        - ''
+        - '&bPhần thưởng:'
+        - ' &7⬩ &b&lTotem Of Undying &f25.0%'
+        - ' &7⬩ &c25 Soul &f100.0%'
+        - ' &7⬩ &c&lBoss Loot Bag &f100.0%'
+        - ' &7⬩ &b&lOffline Generator &fUpgrade Top 1'
+        - ''
+        - '&fĐặt trứng ở &6Outpost'
+        - '&fđể triệu hồi boss này.'
   base:
     lore:
     - '&7Utility blocks to build a base.'
