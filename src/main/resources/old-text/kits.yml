@@ -446,3 +446,24 @@ kits.overlord-once.lore~2:
   - '&ftiến trình &#7BC812chơi game &fthường ngày.'
   - ''
   - '&#F5C845Rank càng cao càng nhiều quyền lợi & quà.'
+kits.generator.lore~2:
+  - '&7Generators để khởi đầu base.'
+kits.protection.lore~2:
+  - '&7Block thủ cho base.'
+kits.base.lore~2:
+  - '&7Block tiện ích để xây base.'
+kits.bombs.lore~2:
+  - '&7Bom để raid base khác.'
+kits.upgrader.show.strength.lore~2:
+  - ''
+  - '&fBảo vật gia cố base.'
+  - '&fDùng để tăng phòng thủ ngay.'
+  - ''
+  - '&fTăng cấp cho mọi'
+  - '&fblock thủ trong'
+  - '&fcube này thêm &9+1 cấp&f!'
+  - ''
+  - '&8[&#7CFC9AChuột phải để dùng&8]'
+kits.generatorplus.lore~2:
+  - '&7Generators mạnh hơn'
+  - '&7cho base.'

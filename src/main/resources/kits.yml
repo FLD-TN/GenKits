@@ -287,7 +287,7 @@ kits:
     permission: 'gencore.class.generator'
     cooldown: 604800
     lore:
-      - '&7Generators để khởi đầu base.'
+      - '&7Generators để khởi đầu căn cứ.'
     items:
       - 'gen:heart_of_the_sea 3'
       - 'gen:nether_star 2'
@@ -330,7 +330,7 @@ kits:
     permission: 'gencore.class.protection'
     cooldown: 604800
     lore:
-      - '&7Block thủ cho base.'
+      - '&7Block thủ cho căn cứ.'
     items:
       - 'block:end_stone 128'
       - 'block:obsidian 64'
@@ -424,7 +424,7 @@ kits:
     permission: 'gencore.class.base'
     cooldown: 604800
     lore:
-      - '&7Block tiện ích để xây base.'
+      - '&7Block tiện ích để xây căn cứ.'
     items:
       - 'block:deepslate 192'
       - 'block:tuff 192'
@@ -439,7 +439,7 @@ kits:
     permission: 'gencore.class.bombs'
     cooldown: 604800
     lore:
-      - '&7Bom để raid base khác.'
+      - '&7Bom để raid căn cứ khác.'
     items:
       - 'bomb:tnt 16'
       - 'bomb:rpg 16'
@@ -510,7 +510,7 @@ kits:
         name: '&9&lBlock Strength &fBomb &7(x3)'
         lore:
           - ''
-          - '&fBảo vật gia cố base.'
+          - '&fBảo vật gia cố căn cứ.'
           - '&fDùng để tăng phòng thủ ngay.'
           - ''
           - '&fTăng cấp cho mọi'
@@ -537,7 +537,7 @@ kits:
     cooldown: 604800
     lore:
       - '&7Generators mạnh hơn'
-      - '&7cho base.'
+      - '&7cho căn cứ.'
     items:
       - 'gen:wind 3'
       - 'gen:warden 2'
