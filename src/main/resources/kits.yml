@@ -388,7 +388,7 @@ kits:
         name: '&8&lVenom Boss Egg &7(x2)'
         lore:
           - '&fTriệu hồi &8Venom Boss &ftrong'
-          - '&fOutpost. Boss sẽ xuất hiện'
+          - '&fkhu Cứ Điểm. Boss sẽ xuất hiện'
           - '&fngay chỗ bạn đặt trứng.'
           - ''
           - '&bPhần thưởng:'
@@ -397,7 +397,7 @@ kits:
           - ' &7&l◦&7 &c&lBoss Loot Bag &f100.0%'
           - ' &7&l◦&7 &b&lOffline Generator &fUpgrade Top 1'
           - ''
-          - '&fĐặt trứng ở &6Outpost'
+          - '&fĐặt trứng ở &6khu Cứ Điểm'
           - '&fđể triệu hồi boss này.'
       dragon:
         material: EGG
@@ -405,7 +405,7 @@ kits:
         name: '&d&lDragon Boss Egg &7(x2)'
         lore:
           - '&fTriệu hồi &dDragon Boss &ftrong'
-          - '&fOutpost. Boss sẽ xuất hiện'
+          - '&fkhu Cứ Điểm. Boss sẽ xuất hiện'
           - '&fngay chỗ bạn đặt trứng.'
           - ''
           - '&bPhần thưởng:'
@@ -414,7 +414,7 @@ kits:
           - ' &7&l◦&7 &c&lBoss Loot Bag &f100.0%'
           - ' &7&l◦&7 &b&lOffline Generator &fUpgrade Top 1'
           - ''
-          - '&fĐặt trứng ở &6Outpost'
+          - '&fĐặt trứng ở &6khu Cứ Điểm'
           - '&fđể triệu hồi boss này.'
   base:
     name: '&e&lBase'
