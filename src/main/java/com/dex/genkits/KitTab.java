@@ -318,6 +318,35 @@ public final class KitTab implements MenuTab {
     }
 
     /**
+     * Golden apples are no kit item any more (owner 25/11/2026): an old kits.yml line 'GOLDEN_APPLE n' /
+     * 'ENCHANTED_GOLDEN_APPLE n' becomes the spear of the kit's sword ('gi:SWORD:diamond_sword_s3' ->
+     * 'gi:SPEAR:diamond_spear_s3'), or goes when the kit has no sword or already a spear.
+     */
+    static List<String> lines(List<String> raw) {
+        List<String> out = new ArrayList<>();
+        String sword = null;
+        boolean spear = false;
+        for (String line : raw) {
+            String first = line.trim().split("\\s+")[0];
+            if (first.startsWith("gi:SWORD:")) sword = first;
+            if (first.startsWith("gi:SPEAR:")) spear = true;
+        }
+        boolean added = false;
+        for (String line : raw) {
+            String first = line.trim().split("\\s+")[0].toUpperCase(Locale.ROOT);
+            if (first.equals("GOLDEN_APPLE") || first.equals("ENCHANTED_GOLDEN_APPLE")) {
+                if (!spear && !added && sword != null) {
+                    out.add("gi:SPEAR:" + sword.substring(9).replace("_sword", "_spear") + " 1");
+                    added = true;
+                }
+                continue;
+            }
+            out.add(line);
+        }
+        return out;
+    }
+
+    /**
      * Kit lines: 'DIAMOND_SWORD 1 sharpness:3 name:&9&lArcher_Bow' (vanilla, _ = space in the name) or GenCore items
      * 'gen:<id> <n>', 'block:<id> <n>', 'turret:<id> <n>', 'bomb:<id> <n>', 'totem:<id> <n>', 'tactical:<id> <n>'.
      */
@@ -325,7 +354,7 @@ public final class KitTab implements MenuTab {
         List<Entry> out = new ArrayList<>();
         if (k == null) return out;
         GenCorePlugin core = GenCorePlugin.instance();
-        for (String line : k.list("items")) {
+        for (String line : lines(k.list("items"))) {
             String[] p = line.trim().split("\\s+");
             if (p.length == 0 || p[0].isEmpty()) continue;
             boolean counted = p.length > 1 && p[1].matches("\\d+");

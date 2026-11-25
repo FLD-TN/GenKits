@@ -493,3 +493,7 @@ kits.boss.show.dragon.lore~3:
   - ''
   - '&fĐặt trứng ở &6Outpost'
   - '&fđể triệu hồi boss này.'
+kits.swordsman.lore~2:
+  - '&7Kiếm mạnh và táo vàng.'
+kits.axeman.lore~2:
+  - '&7Rìu nặng và táo vàng.'
