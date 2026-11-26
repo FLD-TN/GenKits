@@ -51,3 +51,22 @@ tabs:
     - '&#BFC7D5Kit theo rank và class'
     - ''
     - '&#FFD24C▸ &eChuột trái để mở'
+tabs.kits.lore~2:
+  - '&#BFC7D5Kit theo rank và class'
+  - ''
+  - '&8[&#7CFC9AChuột trái để mở&8]'
+kits.preview.info.name~2: '&aClass %name%'
+classes.locked-lore~2:
+  - ''
+  - '&#FF6B6B✘ Chưa sở hữu'
+  - ''
+  - '&#FF5555CHƯA MỞ KHOÁ'
+  - '&fMón này mua được'
+  - '&ftrong &6Shop Xu &fở mục'
+  - '&6Class&f.'
+  - ''
+classes.ready~2: '&#7CFC9A✔ Có thể nhận Class này'
+classes.taken-once~2: '&#FF6B6B✘ Mùa này bạn đã nhận Class này'
+classes.click-lines~3:
+  - '&8[&#7CFC9AChuột trái để nhận Class&8]'
+  - '&8[&#7FDBFFChuột phải để xem trước&8]'

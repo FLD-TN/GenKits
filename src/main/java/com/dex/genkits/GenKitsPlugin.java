@@ -51,8 +51,18 @@ public final class GenKitsPlugin extends JavaPlugin {
                 if (a.length > 0 && a[0].equalsIgnoreCase("reload")) {
                     load();
                     say(s, "&#7CFC9A✔ Đã tải lại kits.yml, config.yml, gui.yml, messages.yml");
+                } else if (a.length >= 3 && a[0].equalsIgnoreCase("give")) {
+                    // Gói quà (Soul Shop): the kit's items once, without unlocking it or any cooldown
+                    org.bukkit.entity.Player target = org.bukkit.Bukkit.getPlayerExact(a[1]);
+                    Cfg k = kits.section("kits." + a[2].toLowerCase(java.util.Locale.ROOT));
+                    if (target == null || k == null) {
+                        say(s, "&#FF6B6B✘ Người chơi không online hoặc không có gói &f" + a[2]);
+                        return true;
+                    }
+                    KitTab.giveOnce(target, a[2].toLowerCase(java.util.Locale.ROOT), k);
+                    say(s, "&#7CFC9A✔ Đã phát đồ của gói &f" + a[2] + " &#7CFC9Acho &f" + target.getName());
                 } else {
-                    say(s, "&#FFD166/genkits reload");
+                    say(s, "&#FFD166/genkits reload &7| &e/genkits give <người> <gói> &7- phát đồ của gói 1 lần");
                 }
                 return true;
             });

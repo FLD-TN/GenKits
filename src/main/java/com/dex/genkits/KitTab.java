@@ -264,6 +264,18 @@ public final class KitTab implements MenuTab {
         plugin.sounds().success(p);
     }
 
+    /** Gói quà: the kit's items and commands once (full inventory: the rest drops at the feet). */
+    static void giveOnce(Player p, String kid, Cfg k) {
+        for (ItemStack it : items(k)) {
+            for (ItemStack left : p.getInventory().addItem(GenMenuApi.gear(it, "kit:" + kid, p.getUniqueId())).values()) {
+                p.getWorld().dropItemNaturally(p.getLocation(), left);
+            }
+        }
+        for (String c : k.list("commands")) {
+            Bukkit.dispatchCommand(Bukkit.getConsoleSender(), Text.fill(c, "player", p.getName()));
+        }
+    }
+
     /** One line of a kit: what the preview shows and the stacks given. */
     private record Entry(ItemStack shown, List<ItemStack> given) {
     }

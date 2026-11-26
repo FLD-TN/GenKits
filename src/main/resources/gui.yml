@@ -6,7 +6,7 @@ tabs:
     material: IRON_CHESTPLATE
     name: '&#C8A27AKit'
     lore:
-      - '&#BFC7D5Kit theo rank và class'
+      - '&#BFC7D5Kit theo rank'
       - ''
       - '&8[&#7CFC9AChuột trái để mở&8]'
 
@@ -31,7 +31,7 @@ kits:
     once: '1 lần mỗi mùa'
     info:
       material: BOOK
-      name: '&aClass %name%'
+      name: '&aGói %name%'
       lore:
         - ''
         - '&fHồi lại sau: &e%cooldown%'
@@ -70,12 +70,12 @@ classes:
     - '&#FF5555CHƯA MỞ KHOÁ'
     - '&fMón này mua được'
     - '&ftrong &6Shop Xu &fở mục'
-    - '&6Class&f.'
+    - '&6Gói quà&f.'
     - ''
-  ready: '&#7CFC9A✔ Có thể nhận Class này'
-  taken-once: '&#FF6B6B✘ Mùa này bạn đã nhận Class này'
+  ready: '&#7CFC9A✔ Có thể nhận Gói này'
+  taken-once: '&#FF6B6B✘ Mùa này bạn đã nhận Gói này'
   # %time%
   wait: '&#FF6B6B✘ Nhận lại sau %time%'
   click-lines:
-    - '&8[&#7CFC9AChuột trái để nhận Class&8]'
+    - '&8[&#7CFC9AChuột trái để nhận Gói&8]'
     - '&8[&#7FDBFFChuột phải để xem trước&8]'
