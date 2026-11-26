@@ -395,7 +395,7 @@ kits:
           - ' &7&l◦&7 &b&lElytra &f25.0%'
           - ' &7&l◦&7 &c25 Soul &f100.0%'
           - ' &7&l◦&7 &c&lBoss Loot Bag &f100.0%'
-          - ' &7&l◦&7 &b&lOffline Generator &fUpgrade Top 1'
+          - ' &7&l◦&7 &b&lNâng Cấp &fOffline Top 1'
           - ''
           - '&fĐặt trứng ở &6khu Cứ Điểm'
           - '&fđể triệu hồi boss này.'
@@ -412,7 +412,7 @@ kits:
           - ' &7&l◦&7 &b&lTotem Of Undying &f25.0%'
           - ' &7&l◦&7 &c25 Soul &f100.0%'
           - ' &7&l◦&7 &c&lBoss Loot Bag &f100.0%'
-          - ' &7&l◦&7 &b&lOffline Generator &fUpgrade Top 1'
+          - ' &7&l◦&7 &b&lNâng Cấp &fOffline Top 1'
           - ''
           - '&fĐặt trứng ở &6khu Cứ Điểm'
           - '&fđể triệu hồi boss này.'
@@ -454,7 +454,7 @@ kits:
     permission: 'gencore.class.totems'
     cooldown: 604800
     lore:
-      - '&7Một Money Totem và một Mining Totem.'
+      - '&7Một Bùa Tài Lộc và một Bùa Thợ Mỏ.'
     items:
       - 'totem:money 1'
       - 'totem:mining 1'
@@ -507,7 +507,7 @@ kits:
       strength:
         material: AMETHYST_SHARD
         amount: 3
-        name: '&9&lBlock Strength &fBomb &7(x3)'
+        name: '&9&lBom &fGia Cố &7(x3)'
         lore:
           - ''
           - '&fBảo vật gia cố căn cứ.'
@@ -521,7 +521,7 @@ kits:
       token:
         material: PRISMARINE_SHARD
         amount: 3
-        name: '&a&lGenerator Upgrade &fToken &7(x3)'
+        name: '&a&lPhiếu Nâng Cấp &fGenerators &7(x3)'
         lore:
           - ''
           - '&fTăng cấp cho'
