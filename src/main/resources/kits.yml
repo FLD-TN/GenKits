@@ -447,14 +447,14 @@ kits:
       - 'bomb:grenade 16'
       - 'bomb:nuke 3'
   totems:
-    name: '&e&lTotems'
+    name: '&e&lBuff'
     icon: BOOK
     slot: 30
     category: class
     permission: 'gencore.class.totems'
     cooldown: 604800
     lore:
-      - '&7Một Money Buff và một Mining Buff.'
+      - '&7Đủ 5 loại Buff, mỗi loại 1 cái.'
     items:
       - 'totem:money 1'
       - 'totem:mining 1'
@@ -462,14 +462,14 @@ kits:
       - 'totem:regen 1'
       - 'totem:weakness 1'
   pets:
-    name: '&e&lPets'
+    name: '&e&lBùa'
     icon: BOOK
     slot: 31
     category: class
     permission: 'gencore.class.pets'
     cooldown: 604800
     lore:
-      - '&7Một pet đồng hành.'
+      - '&75 Hộp Bùa Ngẫu Nhiên.'
     # Pika: 5 Hộp Bùa Ngẫu Nhiên (plugin GenPets); show = hình trong menu, commands = phát thật
     commands:
       - 'genbua box %player% random 5'
@@ -480,14 +480,14 @@ kits:
         name: '&#FFB3C1&lHộp Bùa Ngẫu Nhiên'
         lore:
           - ''
-          - '&fMở &dhộp pet thần kỳ &fnày để nhận'
-          - '&d5 pet ngẫu nhiên&f, mỗi con một sức mạnh riêng.'
+          - '&fMở &dhộp bùa thần kỳ &fnày để nhận'
+          - '&f1 &dbùa ngẫu nhiên&f với sức mạnh riêng.'
           - ''
-          - '&fMỗi pet có số lần dùng giới hạn,'
+          - '&fMỗi bùa có số lần dùng giới hạn,'
           - '&fkỹ năng đặc biệt và thời gian hồi.'
           - ''
           - '&7Liệu bạn có đủ may mắn'
-          - '&7để có bạn đồng hành hiếm, mạnh?'
+          - '&7để có lá bùa hiếm, mạnh?'
           - ''
           - '&8[&#7CFC9AChuột phải để mở Hộp Bùa&8]'
   upgrader:

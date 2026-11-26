@@ -544,3 +544,21 @@ kits.pets.show.box.lore~2:
   - '&8[&#7CFC9AChuột phải để mở Random Pet Box&8]'
 kits.pets.commands:
   - 'genpets box %player% random 5'
+kits.totems.name: '&e&lTotems'
+kits.totems.lore~4:
+  - '&7Một Money Buff và một Mining Buff.'
+kits.pets.name: '&e&lPets'
+kits.pets.lore~2:
+  - '&7Một pet đồng hành.'
+kits.pets.show.box.lore~3:
+  - ''
+  - '&fMở &dhộp pet thần kỳ &fnày để nhận'
+  - '&d5 pet ngẫu nhiên&f, mỗi con một sức mạnh riêng.'
+  - ''
+  - '&fMỗi pet có số lần dùng giới hạn,'
+  - '&fkỹ năng đặc biệt và thời gian hồi.'
+  - ''
+  - '&7Liệu bạn có đủ may mắn'
+  - '&7để có bạn đồng hành hiếm, mạnh?'
+  - ''
+  - '&8[&#7CFC9AChuột phải để mở Hộp Bùa&8]'
