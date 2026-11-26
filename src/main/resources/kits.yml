@@ -472,7 +472,7 @@ kits:
       - '&7Một pet đồng hành.'
     # Pika: 5 Hộp Bùa Ngẫu Nhiên (plugin GenPets); show = hình trong menu, commands = phát thật
     commands:
-      - 'genpets box %player% random 5'
+      - 'genbua box %player% random 5'
     show:
       box:
         material: PINK_SHULKER_BOX
