@@ -527,3 +527,18 @@ kits.totems.lore~2:
   - '&7Một Money Totem và một Mining Totem.'
 kits.upgrader.show.strength.name: '&9&lBlock Strength &fBomb &7(x3)'
 kits.upgrader.show.token.name: '&a&lGenerator Upgrade &fToken &7(x3)'
+kits.totems.lore~3:
+  - '&7Một Bùa Tài Lộc và một Bùa Thợ Mỏ.'
+kits.pets.show.box.name: '&#FFB3C1&lRandom Pet Box'
+kits.pets.show.box.lore~2:
+  - ''
+  - '&fMở &dhộp pet thần kỳ &fnày để nhận'
+  - '&d5 pet ngẫu nhiên&f, mỗi con một sức mạnh riêng.'
+  - ''
+  - '&fMỗi pet có số lần dùng giới hạn,'
+  - '&fkỹ năng đặc biệt và thời gian hồi.'
+  - ''
+  - '&7Liệu bạn có đủ may mắn'
+  - '&7để có bạn đồng hành hiếm, mạnh?'
+  - ''
+  - '&8[&#7CFC9AChuột phải để mở Random Pet Box&8]'

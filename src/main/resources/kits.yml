@@ -454,7 +454,7 @@ kits:
     permission: 'gencore.class.totems'
     cooldown: 604800
     lore:
-      - '&7Một Bùa Tài Lộc và một Bùa Thợ Mỏ.'
+      - '&7Một Money Buff và một Mining Buff.'
     items:
       - 'totem:money 1'
       - 'totem:mining 1'
@@ -470,14 +470,14 @@ kits:
     cooldown: 604800
     lore:
       - '&7Một pet đồng hành.'
-    # Pika: 5 Random Pet Box (plugin GenPets); show = hình trong menu, commands = phát thật
+    # Pika: 5 Hộp Bùa Ngẫu Nhiên (plugin GenPets); show = hình trong menu, commands = phát thật
     commands:
       - 'genpets box %player% random 5'
     show:
       box:
         material: PINK_SHULKER_BOX
         amount: 5
-        name: '&#FFB3C1&lRandom Pet Box'
+        name: '&#FFB3C1&lHộp Bùa Ngẫu Nhiên'
         lore:
           - ''
           - '&fMở &dhộp pet thần kỳ &fnày để nhận'
@@ -489,7 +489,7 @@ kits:
           - '&7Liệu bạn có đủ may mắn'
           - '&7để có bạn đồng hành hiếm, mạnh?'
           - ''
-          - '&8[&#7CFC9AChuột phải để mở Random Pet Box&8]'
+          - '&8[&#7CFC9AChuột phải để mở Hộp Bùa&8]'
   upgrader:
     name: '&e&lUpgrader'
     icon: BOOK
