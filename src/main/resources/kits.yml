@@ -278,7 +278,7 @@ kits:
       - 'gi:TOOL:netherite_pickaxe_e3_u3 1'
       - 'ENDER_PEARL 16'
   # ---- Classes (Pika: tab Classes, mua ở Goldshop > Classes). Đồ trong class theo Pika, nhận lại sau 7 ngày.
-  # show = món chỉ hiện trong xem trước (server chưa có: trứng boss, hộp pet, Block Strength Bomb, Upgrade Token)
+  # show = món chỉ hiện trong xem trước (đồ phát bằng commands, vd Hộp Bùa của GenPets)
   generator:
     name: '&e&lGenerator'
     icon: BOOK
@@ -342,9 +342,9 @@ kits:
     permission: 'gencore.class.swordsman'
     cooldown: 604800
     lore:
-      - '&7Kiếm mạnh.'
+      - '&7Kiếm netherite Sắc bén 6.'
     items:
-      - 'gi:SWORD:netherite_sword_s5_u3_fa2 1'
+      - 'gi:SWORD:netherite_sword_s6_u3_fa2 1'
   axeman:
     name: '&e&lAxeman'
     icon: BOOK
@@ -353,9 +353,9 @@ kits:
     permission: 'gencore.class.axeman'
     cooldown: 604800
     lore:
-      - '&7Rìu nặng.'
+      - '&7Rìu netherite Sắc bén 6.'
     items:
-      - 'gi:AXE:netherite_axe_s5_u3_fa2 1'
+      - 'gi:AXE:netherite_axe_s6_u3_fa2 1'
   fighter:
     name: '&e&lFighter'
     icon: BOOK
@@ -364,58 +364,14 @@ kits:
     permission: 'gencore.class.fighter'
     cooldown: 604800
     lore:
-      - '&7Trọn bộ giáp kim cương.'
+      - '&7Trọn bộ giáp netherite'
+      - '&7và kiếm netherite.'
     items:
       - 'gi:ARMOR:netherite_helmet_p4_u4 1'
       - 'gi:ARMOR:netherite_chestplate_p4_u4 1'
       - 'gi:ARMOR:netherite_leggings_p4_u4 1'
-      - 'gi:ARMOR:netherite_boots_p4_u4_ff4 1'
+      - 'gi:ARMOR:netherite_boots_p4_u4 1'
       - 'gi:SWORD:netherite_sword_s4_u4 1'
-  boss:
-    name: '&e&lBoss'
-    icon: BOOK
-    slot: 23
-    category: class
-    permission: 'gencore.class.boss'
-    cooldown: 604800
-    lore:
-      - '&7Đồ tiếp tế để đánh boss.'
-    # Pika: trứng boss (server chưa có) - chỉ hiện, chưa phát
-    show:
-      venom:
-        material: EGG
-        amount: 2
-        name: '&8&lVenom Boss Egg &7(x2)'
-        lore:
-          - '&fTriệu hồi &8Venom Boss &ftrong'
-          - '&fkhu Cứ Điểm. Boss sẽ xuất hiện'
-          - '&fngay chỗ bạn đặt trứng.'
-          - ''
-          - '&bPhần thưởng:'
-          - ' &7&l◦&7 &b&lElytra &f25.0%'
-          - ' &7&l◦&7 &c25 Soul &f100.0%'
-          - ' &7&l◦&7 &c&lBoss Loot Bag &f100.0%'
-          - ' &7&l◦&7 &b&lNâng Cấp &fOffline Top 1'
-          - ''
-          - '&fĐặt trứng ở &6khu Cứ Điểm'
-          - '&fđể triệu hồi boss này.'
-      dragon:
-        material: EGG
-        amount: 2
-        name: '&d&lDragon Boss Egg &7(x2)'
-        lore:
-          - '&fTriệu hồi &dDragon Boss &ftrong'
-          - '&fkhu Cứ Điểm. Boss sẽ xuất hiện'
-          - '&fngay chỗ bạn đặt trứng.'
-          - ''
-          - '&bPhần thưởng:'
-          - ' &7&l◦&7 &b&lTotem Of Undying &f25.0%'
-          - ' &7&l◦&7 &c25 Soul &f100.0%'
-          - ' &7&l◦&7 &c&lBoss Loot Bag &f100.0%'
-          - ' &7&l◦&7 &b&lNâng Cấp &fOffline Top 1'
-          - ''
-          - '&fĐặt trứng ở &6khu Cứ Điểm'
-          - '&fđể triệu hồi boss này.'
   base:
     name: '&e&lBase'
     icon: BOOK
@@ -424,7 +380,8 @@ kits:
     permission: 'gencore.class.base'
     cooldown: 604800
     lore:
-      - '&7Block tiện ích để xây căn cứ.'
+      - '&7Block, turret và Generators'
+      - '&7để xây căn cứ.'
     items:
       - 'block:deepslate 192'
       - 'block:tuff 192'
@@ -469,15 +426,15 @@ kits:
     permission: 'gencore.class.pets'
     cooldown: 604800
     lore:
-      - '&75 Hộp Bùa Ngẫu Nhiên.'
-    # Pika: 5 Hộp Bùa Ngẫu Nhiên (plugin GenPets); show = hình trong menu, commands = phát thật
+      - '&78 Hộp Bùa Ngẫu Nhiên.'
+    # 8 Hộp Bùa Ngẫu Nhiên (plugin GenPets); show = hình trong menu, commands = phát thật
     commands:
-      - 'genbua box %player% random 5'
+      - 'genbua box %player% random 8'
     show:
       box:
         material: PINK_SHULKER_BOX
-        amount: 5
-        name: '&#FFB3C1&lHộp Bùa Ngẫu Nhiên'
+        amount: 8
+        name: '&#FFB3C1&lHộp Bùa Ngẫu Nhiên &7(x8)'
         lore:
           - ''
           - '&fMở &dhộp bùa thần kỳ &fnày để nhận'
@@ -498,47 +455,20 @@ kits:
     permission: 'gencore.class.upgrader'
     cooldown: 604800
     lore:
-      - '&7Tiền để nâng cấp'
-      - '&7Generators.'
+      - '&7Đồ nâng cấp căn cứ'
+      - '&7và Generators.'
     items:
+      - 'tactical:block-strength-bomb 3'
+      - 'tactical:generator-upgrade-token 3'
       - 'bomb:instant-breaker 3'
-    # Pika: 2 món server chưa có - chỉ hiện, chưa phát
-    show:
-      strength:
-        material: AMETHYST_SHARD
-        amount: 3
-        name: '&9&lBom &fGia Cố &7(x3)'
-        lore:
-          - ''
-          - '&fBảo vật gia cố căn cứ.'
-          - '&fDùng để tăng phòng thủ ngay.'
-          - ''
-          - '&fTăng cấp cho mọi'
-          - '&fblock thủ trong'
-          - '&fcube này thêm &9+1 cấp&f!'
-          - ''
-          - '&8[&#7CFC9AChuột phải để dùng&8]'
-      token:
-        material: PRISMARINE_SHARD
-        amount: 3
-        name: '&a&lPhiếu Nâng Cấp &fGenerators &7(x3)'
-        lore:
-          - ''
-          - '&fTăng cấp cho'
-          - '&f1 Generators thêm &a+1 cấp&f!'
-          - ''
-          - '&8[&#7CFC9AChuột phải vào Generators để dùng&8]'
-  generatorplus:
-    name: '&e&lGeneratorPlus'
+  rune:
+    name: '&e&lRune'
     icon: BOOK
-    slot: 33
+    slot: 23
     category: class
-    permission: 'gencore.class.generatorplus'
+    permission: 'gencore.class.rune'
     cooldown: 604800
     lore:
-      - '&7Generators mạnh hơn'
-      - '&7cho căn cứ.'
+      - '&71 Rune Phù Phép.'
     items:
-      - 'gen:wind 3'
-      - 'gen:warden 2'
-      - 'gen:dragon 2'
+      - 'tactical:instant-enchantment-rune 1'

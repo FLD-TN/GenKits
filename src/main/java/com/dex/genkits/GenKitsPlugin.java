@@ -82,6 +82,7 @@ public final class GenKitsPlugin extends JavaPlugin {
 
     private void load() {
         cfg = Cfg.load(this, "config.yml");
+        Retire.run(this, "kits.yml", List.of("kits.boss", "kits.generatorplus", "kits.upgrader.show"));
         kits = Cfg.load(this, "kits.yml");
         gui = Cfg.load(this, "gui.yml");
         messages = Cfg.load(this, "messages.yml");

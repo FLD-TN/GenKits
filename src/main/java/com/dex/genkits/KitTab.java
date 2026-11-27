@@ -297,7 +297,7 @@ public final class KitTab implements MenuTab {
                 if (s == null) continue;
                 ItemStack it = Icons.of(Icons.material(s.str("material", "PAPER"), Material.PAPER), s.str("name", id),
                         s.list("lore"));
-                it.setAmount(Math.max(1, Math.min(64, s.integer("amount", 1))));
+                count(it, s.integer("amount", 1));
                 out.add(it);
             }
         }
@@ -315,10 +315,26 @@ public final class KitTab implements MenuTab {
         return out;
     }
 
+    /**
+     * Amount on a preview icon; items that do not stack (Hộp Bùa, shulker boxes) get a bigger stack size so the
+     * icon shows x8 and not 1 (owner 27/11/2026).
+     */
+    private static void count(ItemStack it, int amount) {
+        int n = Math.max(1, Math.min(64, amount));
+        if (n > it.getMaxStackSize()) {
+            ItemMeta meta = it.getItemMeta();
+            if (meta != null) {
+                meta.setMaxStackSize(n);
+                it.setItemMeta(meta);
+            }
+        }
+        it.setAmount(n);
+    }
+
     /** Preview icon: amount on the item; "(xN)" after the name when told so (Pika: blocks, bombs). */
     private static ItemStack shown(ItemStack one, int amount, boolean suffix) {
         ItemStack c = one.clone();
-        c.setAmount(Math.max(1, Math.min(64, amount)));
+        count(c, amount);
         if (suffix && amount > 1) {
             ItemMeta meta = c.getItemMeta();
             if (meta != null && meta.hasDisplayName()) {

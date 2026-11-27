@@ -562,3 +562,32 @@ kits.pets.show.box.lore~3:
   - '&7để có bạn đồng hành hiếm, mạnh?'
   - ''
   - '&8[&#7CFC9AChuột phải để mở Hộp Bùa&8]'
+kits.swordsman.lore~3:
+  - '&7Kiếm mạnh.'
+kits.swordsman.items~2:
+  - 'gi:SWORD:netherite_sword_s5_u3_fa2 1'
+kits.axeman.lore~3:
+  - '&7Rìu nặng.'
+kits.axeman.items~2:
+  - 'gi:AXE:netherite_axe_s5_u3_fa2 1'
+kits.fighter.lore~2:
+  - '&7Trọn bộ giáp kim cương.'
+kits.fighter.items~2:
+  - 'gi:ARMOR:netherite_helmet_p4_u4 1'
+  - 'gi:ARMOR:netherite_chestplate_p4_u4 1'
+  - 'gi:ARMOR:netherite_leggings_p4_u4 1'
+  - 'gi:ARMOR:netherite_boots_p4_u4_ff4 1'
+  - 'gi:SWORD:netherite_sword_s4_u4 1'
+kits.base.lore~3:
+  - '&7Block tiện ích để xây căn cứ.'
+kits.pets.lore~3:
+  - '&75 Hộp Bùa Ngẫu Nhiên.'
+kits.pets.commands~2:
+  - 'genbua box %player% random 5'
+kits.pets.show.box.amount: 5
+kits.pets.show.box.name~2: '&#FFB3C1&lHộp Bùa Ngẫu Nhiên'
+kits.upgrader.lore~2:
+  - '&7Tiền để nâng cấp'
+  - '&7Generators.'
+kits.upgrader.items:
+  - 'bomb:instant-breaker 3'
