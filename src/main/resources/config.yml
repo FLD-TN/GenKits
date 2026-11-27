@@ -9,12 +9,7 @@ menu:
 starter-kit:
   enabled: true
   items:
-    helmet: { gi: 'ARMOR:copper_helmet_p2_u2' }
-    chestplate: { gi: 'ARMOR:copper_chestplate_p2_u2' }
-    leggings: { gi: 'ARMOR:copper_leggings_p2_u2' }
-    boots: { gi: 'ARMOR:copper_boots_p2_u2' }
-    sword: { gi: 'SWORD:copper_sword_s1_u2' }
-    pickaxe: { gi: 'PICKAXE:copper_e1_u2' }
+    # kiếm, cúp, giáp: người mới mua miễn phí trong GenTutorial (chủ server 27/11/2026: tránh lẫn lúc học)
     bow: { gi: 'BOW:bow' }
     arrows: { material: ARROW, amount: 16 }
     food: { material: COOKED_PORKCHOP, amount: 16 }
