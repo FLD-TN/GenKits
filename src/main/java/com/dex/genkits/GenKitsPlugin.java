@@ -81,11 +81,11 @@ public final class GenKitsPlugin extends JavaPlugin {
     }
 
     private void load() {
-        cfg = Cfg.load(this, "config.yml");
-        Retire.run(this, "kits.yml", List.of("kits.boss", "kits.generatorplus", "kits.upgrader.show"));
         // owner 27/11/2026: no copper sword / pickaxe / armour in the starter kit (bought free in GenTutorial)
         Retire.run(this, "config.yml", List.of("starter-kit.items.helmet", "starter-kit.items.chestplate",
                 "starter-kit.items.leggings", "starter-kit.items.boots", "starter-kit.items.sword", "starter-kit.items.pickaxe"));
+        cfg = Cfg.load(this, "config.yml");
+        Retire.run(this, "kits.yml", List.of("kits.boss", "kits.generatorplus", "kits.upgrader.show"));
         kits = Cfg.load(this, "kits.yml");
         gui = Cfg.load(this, "gui.yml");
         messages = Cfg.load(this, "messages.yml");
