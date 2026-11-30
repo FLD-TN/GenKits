@@ -401,6 +401,13 @@ public final class KitTab implements MenuTab {
                         if (c2 > 0) one = GenMenuApi.gearTemplate(id.substring(0, c2), id.substring(c2 + 1));
                         suffix = false;
                     }
+                    // a generator pickaxe of pickaxes.yml (owner 30/11/2026: the starter kit's pickaxe breaks
+                    // generators and block thủ and can be enchanted like a shop pickaxe)
+                    case "pickaxe" -> {
+                        var pk = core.types().pickaxe(id);
+                        if (pk != null) one = items.pickaxe(pk);
+                        suffix = false;
+                    }
                     case "gen" -> {
                         var g = core.types().generator(id);
                         if (g != null) one = items.generator(g, g.durability());

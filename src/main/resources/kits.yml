@@ -4,6 +4,7 @@
 # Rank GenPvP dùng tên BoxPvP: hero = Thug, master = Ronin, legend = Bandit, champion = Phantom,
 # zeus = Mythic, ultimate = Reaper, overlord = Kingpin.
 # items: '<VẬT PHẨM> <số lượng> <phù phép:cấp> ...' hoặc 'gi:<LOẠI>:<mã> <số lượng>' (mẫu GenItems, sửa bằng /gi),
+#   'pickaxe:<mã pickaxes.yml> 1' (cúp Generators: phá được máy, block thủ, phù phép được), 'gen:<mã> n', 'block:<mã> n',
 #   commands: lệnh console thêm (%player%)
 # slot: ô trong menu 54 ô (Pika Kit Menu: kit ngày 11-17, kit 1 lần 20-26; Classes: 12-16...),
 #   không ghi = tự xếp vào ô trống. category: kit / class (tab Kits hay tab Classes; quyền gencore.class.* = class)
@@ -22,7 +23,7 @@ kits:
       - '&fcho mọi người chơi.'
     items:
       - 'gi:SWORD:stone_sword 1'
-      - 'gi:TOOL:stone_pickaxe 1'
+      - 'pickaxe:stone 1'
       - 'gi:ARMOR:leather_chestplate 1'
       - 'COOKED_BEEF 16'
   hero:
