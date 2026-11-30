@@ -41,8 +41,9 @@ public final class GenKitsPlugin extends JavaPlugin {
         GenMenuApi.kitPreviews(id -> {
             Cfg k = kits.section("kits." + id);
             if (k == null) return null;
+            // previewItems: also the 'show' entries of kits given by commands (Gói Bùa = 8 Hộp Bùa)
             return new GenMenuApi.KitPreview(k.str("name", id), Icons.material(k.str("icon", "CHEST"), Material.CHEST),
-                    KitTab.items(k));
+                    KitTab.previewItems(k));
         });
         var cmd = getCommand("genkits");
         if (cmd != null) {
