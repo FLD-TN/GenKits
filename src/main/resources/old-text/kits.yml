@@ -593,3 +593,4 @@ kits.upgrader.items:
   - 'bomb:instant-breaker 3'
 kits.legend.name: '&x&f&d&a&9&4&b&lʟ&x&f&c&b&9&4&f&lᴇ&x&f&b&c&9&5&4&lɢ&x&f&9&d&8&5&8&lᴇ&x&f&8&e&8&5&d&lɴ&x&f&7&f&8&6&1&lᴅ &fKit'
 kits.legend-once.name: '&x&f&d&a&9&4&b&lʟ&x&f&c&b&9&4&f&lᴇ&x&f&b&c&9&5&4&lɢ&x&f&9&d&8&5&8&lᴇ&x&f&8&e&8&5&d&lɴ&x&f&7&f&8&6&1&lᴅ &fOnce Kit'
+kits.pets.show.box.material: 'PINK_SHULKER_BOX'

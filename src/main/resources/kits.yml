@@ -432,7 +432,7 @@ kits:
       - 'genbua box %player% random 8'
     show:
       box:
-        material: PINK_SHULKER_BOX
+        material: NOTE_BLOCK
         amount: 8
         name: '&#FFB3C1&lHộp Bùa Ngẫu Nhiên &7(x8)'
         lore:
