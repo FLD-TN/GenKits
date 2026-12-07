@@ -39,6 +39,8 @@ public final class StarterKits implements Listener {
     public void onJoin(PlayerJoinEvent event) {
         Player p = event.getPlayer();
         if (!plugin.cfg().bool("starter-kit.enabled", true)) return;
+        // GenBots' bots: no starter kit (GenItems dresses them)
+        if (p.hasMetadata("genbots-bot")) return;
         if (given(p)) return;
         Bukkit.getScheduler().runTaskLater(plugin, () -> {
             if (!p.isOnline() || given(p)) return;
